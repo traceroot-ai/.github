@@ -24,6 +24,13 @@ traceroot: the open-source platform that continuously improves your ai agents.
     <a href="https://github.com/traceroot-ai/traceroot">Source code</a> ·
     <a href="https://discord.gg/TM2m3CtKuC">Community</a>
   </p>
+  <p>
+    Deploy and extend:
+    <a href="https://github.com/traceroot-ai/traceroot-k8s">Kubernetes chart</a> ·
+    <a href="https://github.com/traceroot-ai/traceroot-terraform-aws">Terraform on AWS</a> ·
+    <a href="https://github.com/traceroot-ai/traceroot-skills">Skills</a> ·
+    <a href="https://github.com/traceroot-ai/traceroot-harbor">Harbor importer</a>
+  </p>
 </div>
 
 <!-- Links -->
